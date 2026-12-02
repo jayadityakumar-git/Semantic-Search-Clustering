@@ -1,0 +1,7 @@
+google-genai
+scikit-learn
+pandas
+numpy
+matplotlib
+datasets
+sentence-transformers
